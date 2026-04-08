@@ -1,19 +1,32 @@
-<%- include('../partials/headerlog') %>
+<!DOCTYPE html>
+<html lang="en">
 
-<div class="todo">
-    <div class="registro-todo">
-        <div class="registro">
-            <h1 class="registrate">¡Inicio!</h1>
-            <input type="text" class="registro" placeholder="Tu email">
-        </div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
 
-        <div class="registro">
-            <input type="password" class="registro" placeholder="Repite tu contraseña">
+<body>
+    <%- include('../partials/headerlog') %>
+        <main>
+            <div class="todo">
+                <div class="registro-todo">
+                    <div class="registro">
+                        <h1 class="registrate">¡Inicio!</h1>
+                        <input type="text" class="registro" placeholder="Tu email">
+                    </div>
 
-            <a href="/index"> <button class="boton">iniciar sesion</button></a>
-        </div>
-        <p>¿No tienes una cuenta?<a href="/register">Registrarse</a></p>
-    </div>
-</div>
+                    <div class="registro">
+                        <input type="password" class="registro" placeholder="Repite tu contraseña">
 
-<%- include('../partials/footer') %>
+                        <a href="/index"> <button class="boton">iniciar sesion</button></a>
+                    </div>
+                    <p>¿No tienes una cuenta?<a href="/register">Registrarse</a></p>
+                </div>
+            </div>
+        </main>
+
+        <%- include('../partials/footer') %>
+</body>
+</html>
